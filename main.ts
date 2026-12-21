@@ -38,6 +38,8 @@ const even = new Int32Array(Math.max(1, bytes.length));
 
 function longestPalindrome(start: number, n: number): number {
   if (n === 0) return 0;
+  if (n === 1) return 1;
+  if (n === 2) return bytes[start] === bytes[start + 1] ? 2 : 1;
   let best = 1;
 
   let edgeLeft = 0;
